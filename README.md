@@ -10,7 +10,7 @@
 >
 > As a result, the per-department authentication, billing and rate-limiting described below are not enforced. If you have deployed this sample, delete the stack, or at minimum restrict network access to the load balancer and rotate the LiteLLM master key.
 >
-> Thanks to the security researcher who reported this issue through the AWS VDP.
+> Thanks to security researcher **oli**, who reported this issue through the AWS Vulnerability Disclosure Program on HackerOne.
 
 This solution leverages Bedrock interfaces to enhance interactions with multiple models, offering playground for partner models. It supports AWS China accounts, ensuring stable and consistent aws SDK interaction experiences and user cumulative billing and rate limiting capabilities.
 
